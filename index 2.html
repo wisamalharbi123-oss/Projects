@@ -1,0 +1,95 @@
+<!DOCTYPE html><html><head><style></style></head><body>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    <title>Wesam Hub</title>
+    <link rel="manifest" href="manifest.json">
+    <style>
+        * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+        body { 
+            background: #050505; color: white; 
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            margin: 0; padding: 0; overflow-x: hidden;
+        }
+        .header {
+            padding: 40px 20px 20px;
+            text-align: right;
+            background: linear-gradient(to bottom, #1a1a1a, #050505);
+        }
+        .header h1 { font-size: 28px; margin: 0; color: #fff; }
+        .header p { color: #888; margin: 5px 0 0; font-size: 14px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+            padding: 20px;
+        }
+
+        .card {
+            background: #1c1c1e;
+            border-radius: 22px;
+            padding: 20px;
+            text-decoration: none;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            transition: transform 0.2s;
+            border: 1px solid #2c2c2e;
+        }
+
+        .card:active { transform: scale(0.95); background: #2c2c2e; }
+
+        .icon-box {
+            width: 70px; height: 70px;
+            border-radius: 18px;
+            display: flex; align-items: center; justify-content: center;
+            font-size: 35px; margin-bottom: 12px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.3);
+        }
+
+        /* ألوان الأيقونات */
+        .bg-1 { background: linear-gradient(135deg, #FF512F, #DD2476); }
+        .bg-2 { background: linear-gradient(135deg, #2193b0, #6dd5ed); }
+        .bg-3 { background: linear-gradient(135deg, #11998e, #38ef7d); }
+        .bg-4 { background: linear-gradient(135deg, #8E2DE2, #4A00E0); }
+
+        .card span { font-size: 14px; font-weight: 600; text-align: center; }
+    </style>
+</head>
+<body>
+
+    <div class="header">
+        <h1>مشاريع وسام</h1>
+        <p>تطبيقات احترافية في مكان واحد</p>
+    </div>
+
+    <div class="grid">
+        <a href="https://alhrbywsam467-a11y.github.io/WesamSmartTools/" class="card">
+            <div class="icon-box bg-1">🛠️</div>
+            <span>أدوات ذكية</span>
+        </a>
+
+        <a href="https://alhrbywsam467-a11y.github.io/Wesam-" class="card">
+            <div class="icon-box bg-2">📱</div>
+            <span>محرر الجوال</span>
+        </a>
+
+        <a href="https://alhrbywsam467-a11y.github.io/RoastMaster2/" class="card">
+            <div class="icon-box bg-3">🎮</div>
+            <span>RoastMaster</span>
+        </a>
+
+        <a href="https://alhrbywsam467-a11y.github.io/Wesam-Pro-Editor/" class="card">
+            <div class="icon-box bg-4">✍️</div>
+            <span>المحرر البرمجي</span>
+        </a>
+    </div>
+
+</body>
+</html><script></script></body></html>
